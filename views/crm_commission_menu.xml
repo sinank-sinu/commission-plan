@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<odoo>
+    <menuitem id="crm_commission_menu_root" name="Commission Plan"/>
+    <menuitem id="crm_commission_first_level_menu" name="All Commission" parent="crm_commission_menu_root"/>
+    <menuitem id="crm_commission_action" name="All Commission" parent="crm_commission_first_level_menu" action="crm_commission_view_action"/>
+</odoo>

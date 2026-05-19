@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_crm_commission,crm.commission,model_crm_commission,base.group_user,1,1,1,1
+access_commission_product_part,commission.product.part,model_commission_product_part,base.group_user,1,1,1,1
+access_commission_revenue,commission.revenue,model_commission_revenue,base.group_user,1,1,1,1
+
